@@ -1,0 +1,79 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	border: 0;
+}
+
+$cyan-600: #4d96a9;
+$cyan-300: #8fe3f9;
+$purple-600: #855fb1;
+$purple-300: #d9b8ff;
+$slate-900: #28283d;
+$slate-600: #87879d;
+$slate-300: #d1d1df;
+$white: #fafafa;
+
+%text-preset-1 {
+	font-family: 'Red Hat Display', sans-serif;
+	/*font-size: 64px;*/
+	font-size: 4.44vw;
+	font-weight: 900;
+	line-height: 110%;
+	letter-spacing: 0;
+}
+
+%text-preset-2 {
+	font-family: 'Red Hat Display', sans-serif;
+	/*font-size: 40px;*/
+	font-size: 2.78vw;
+	font-weight: 900;
+	line-height: 110%;
+	letter-spacing: 0;
+}
+
+%text-preset-3 {
+	font-family: 'Red Hat Display', sans-serif;
+	/*font-size: 16px;*/
+	font-size: 1.11vw;
+	font-weight: 900;
+	line-height: 110%;
+	letter-spacing: 0;
+}
+
+%text-preset-4 {
+	font-family: 'Red Hat Display', sans-serif;
+	/*font-size: 18px;*/
+	font-size: 1.25vw;
+	font-weight: 500;
+	line-height: 110%;
+	letter-spacing: 0;
+}
+
+%text-preset-5 {
+	font-family: 'Red Hat Display', sans-serif;
+	/*font-size: 16px;*/
+	font-size: 1.11vw;
+	font-weight: 900;
+	line-height: 150%;
+	letter-spacing: 0;
+}
+
+@mixin button($color, $font-color) {
+	height: 56px;
+	width: 193px;
+	background-color: $color;
+	color: $font-color;
+	padding: 16px 40px 16px 40px;
+	border-radius: 29px;
+}
