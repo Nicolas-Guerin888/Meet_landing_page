@@ -1,1 +1,145 @@
 @use 'settings';
+
+.header {
+	height: 108px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.section-top {
+	padding: 64px 0 64px 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	&__L-portraits {
+		position: relative;
+		right: 84px;
+	}
+	&__description {
+		width: 31%;
+		margin: 0 32px 0 32px;
+	}
+	&__R-portraits {
+		position: relative;
+		left: 84px;
+		top: 23px;
+	}
+}
+
+.description {
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+	&__title {
+		@extend %text-preset-1;
+	}
+	&__content {
+		@extend %text-preset-4;
+	}
+	&__buttons {
+		padding: 0 8px 0 8px;
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+	}
+	&__CTA {
+		@include settings.button(settings.$cyan-600, settings.$cyan-300);
+		&:hover {
+			background-color: #71c0d4;
+		}
+	}
+	&__about {
+		@include settings.button(settings.$purple-600, settings.$white);
+		&:hover {
+			background-color: #b18bdd;
+		}
+	}
+}
+
+.section-bottom {
+	padding: 56px 80px 72px 80px;
+	&__portraits {
+		margin: 64px 0 64px 0;
+		height: 256px;
+		display: flex;
+		gap: 32px;
+		justify-content: center;
+		img {
+			border-radius: 10px;
+		}
+	}
+	&__presentation {
+		height: 235px;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+	}
+}
+
+.presentation {
+	&__title {
+		height: 122px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: space-between;
+		h2 {
+			@extend %text-preset-3;
+		}
+		h3 {
+			@extend %text-preset-2;
+			text-align: center;
+		}
+	}
+	&__text {
+		@extend %text-preset-4;
+		text-align: center;
+	}
+}
+
+.footer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	position: relative;
+	&__number {
+		z-index: 10;
+	}
+	img {
+		margin-top: 108px;
+		display: block;
+		position: absolute;
+		z-index: 1;
+	}
+	&__contener {
+		position: absolute;
+		top: 0;
+		z-index: 5;
+		margin-top: 108px;
+		height: 312px;
+		width: 1440px;
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		align-items: center;
+		background-color: rgba(settings.$cyan-600, 0.9);
+	}
+	&__slogan {
+		@extend %text-preset-2;
+		color: settings.$white;
+	}
+	&__hook {
+		@extend %text-preset-4;
+		color: settings.$white;
+	}
+	&__CTA {
+		@include settings.button(settings.$purple-600, settings.$purple-300);
+		&:hover {
+			background-color: #b18bdd;
+		}
+	}
+}

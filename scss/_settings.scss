@@ -4,6 +4,15 @@
 	box-sizing: border-box;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	all: unset;
+}
+
 .sr-only {
 	position: absolute;
 	width: 1px;
@@ -24,56 +33,93 @@ $slate-600: #87879d;
 $slate-300: #d1d1df;
 $white: #fafafa;
 
+body {
+	background-color: $white;
+}
+
 %text-preset-1 {
 	font-family: 'Red Hat Display', sans-serif;
-	/*font-size: 64px;*/
-	font-size: 4.44vw;
+	font-size: 64px;
+	/*font-size: 4.44vw;*/
 	font-weight: 900;
 	line-height: 110%;
 	letter-spacing: 0;
+	color: $slate-900;
 }
 
 %text-preset-2 {
 	font-family: 'Red Hat Display', sans-serif;
-	/*font-size: 40px;*/
-	font-size: 2.78vw;
+	font-size: 40px;
+	/*font-size: 2.78vw;*/
 	font-weight: 900;
 	line-height: 110%;
 	letter-spacing: 0;
+	color: $slate-900;
 }
 
 %text-preset-3 {
 	font-family: 'Red Hat Display', sans-serif;
-	/*font-size: 16px;*/
-	font-size: 1.11vw;
+	font-size: 16px;
+	/*font-size: 1.11vw;*/
 	font-weight: 900;
 	line-height: 110%;
-	letter-spacing: 0;
+	letter-spacing: 4px;
+	color: $cyan-600;
 }
 
 %text-preset-4 {
 	font-family: 'Red Hat Display', sans-serif;
-	/*font-size: 18px;*/
-	font-size: 1.25vw;
+	font-size: 18px;
+	/*font-size: 1.25vw;*/
 	font-weight: 500;
-	line-height: 110%;
+	line-height: 150%;
 	letter-spacing: 0;
+	color: $slate-600;
 }
 
 %text-preset-5 {
 	font-family: 'Red Hat Display', sans-serif;
-	/*font-size: 16px;*/
-	font-size: 1.11vw;
+	font-size: 16px;
+	/*font-size: 1.11vw;*/
 	font-weight: 900;
 	line-height: 150%;
 	letter-spacing: 0;
+	color: $slate-600;
 }
 
 @mixin button($color, $font-color) {
+	@extend %text-preset-5;
 	height: 56px;
 	width: 193px;
 	background-color: $color;
-	color: $font-color;
-	padding: 16px 40px 16px 40px;
+	color: $white;
+	padding: 16px 40px;
 	border-radius: 29px;
+	cursor: pointer;
+	span {
+		color: $font-color;
+	}
+}
+
+.number {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	&__line {
+		width: 1px;
+		height: 80px;
+		background-color: $slate-300;
+	}
+	&__content {
+		border: solid 1px $slate-300;
+		border-radius: 50%;
+		background-color: $white;
+		height: 56px;
+		width: 56px;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		@extend %text-preset-5;
+	}
 }
